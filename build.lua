@@ -28,13 +28,15 @@ local excl_files = {
 	".gitattributes",
 	".gitignore",
 	"build.lua",
+	"README.md",
 }
 
 local excl_folders = {
 	"build",
 	"devres",
 	".git",
-	"extras"
+	"extras",
+	"levels"
 }
 
 -- create build and package folders
