@@ -23,4 +23,5 @@ Easing library(port of Robert Penner's easing equations) by Emmanuel Oga - https
 Menu track by BackGroundMusicMaster - https://pixabay.com/music/phonk-clean-tech-ambient-voiceover-bed-515246/  
 Drone sound by bretbernhoft - https://pixabay.com/sound-effects/film-special-effects-rumbling-23-441042/  
 Fonts: Nexa Heavy (by Svet Simov), Beon (by Bastien Sozeau)  
+Json library by rxi - https://github.com/rxi/json.lua  
 Some 3D assets from the original game itself
